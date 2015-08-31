@@ -8,7 +8,6 @@
 ">http://airccse.org/journal/ijpla/ijpla.html
 </a></h4>
 
-
 <h5><font color="#0099FF">Scope &amp; Topics</font></h5>
 <p align="justify">International journal of Programming Languages and applications is dedicated to the distribution of research results in the areas of Programming Languages and applications.
 
@@ -25,9 +24,7 @@ Authors are solicited to contribute to the journal by submitting articles that i
 </ul>
 <h5><font color="#0099FF">Paper Submission</font></h5>
 <p align="justify">Paper Submission
-
-          Authors are invited to submit papers for this journal through E-mail: ijplajournal@yahoo.com (or) ijplajournal@airccse.org. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. <p>
-
+Authors are invited to submit papers for this journal through E-mail: ijplajournal@yahoo.com (or) ijplajournal@airccse.org. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. <p>
 
 <h5><font color="#0099FF">Important Dates</font></h5>
 <ul>
