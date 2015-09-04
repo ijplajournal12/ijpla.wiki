@@ -28,8 +28,8 @@ Authors are invited to submit papers for this journal through E-mail: ijplajourn
 
 <h5><font color="#0099FF">Important Dates</font></h5>
 <ul>
-	<li><b>Submission Deadline :</b>   August 28, 2015</li>
-	<li><b>Notification                  :</b>  September 20, 2015</li>
-	<li><b>Final Manuscript Due :</b>  October 05, 2015</li>
+	<li><b>Submission Deadline :</b>   September 13, 2015</li>
+	<li><b>Notification                  :</b>October 13, 2015</li>
+	<li><b>Final Manuscript Due :</b>  October 20, 2015</li>
 	<li><b>Publication Date          :</b>Determined by the Editor-in-Chief</li>
 </ul>
